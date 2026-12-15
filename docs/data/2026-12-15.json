@@ -1,0 +1,250 @@
+{
+  "date": "2026-12-15",
+  "topics": [
+    {
+      "topic": "((adherence OR persistence OR switch OR discontinue) AND (GLP-1 OR \"GLP-1 RA\"))",
+      "articles": [
+        {
+          "pmid": "43184926",
+          "title": "Real-World Clinical Insights into Implementing Low-Calorie Diets and Meal Replacements for Obesity and Diabesity: A Workshop-Based Descriptive Survey with Expert Commentary.",
+          "abstract": "Obesity and type 2 diabetes mellitus frequently coexist as \"diabesity,\" representing a major public health challenge in India due to rapid urbanization, dietary transition, and sedentary lifestyles. Structured calorie-restricted dietary approaches such as low-calorie diets (LCDs), very-low-calorie diets (VLCDs), and meal replacement (MR) formulas have demonstrated efficacy for weight reduction and metabolic improvement. However, evidence describing their real-world implementation in routine clinical practice remains limited. So, the aim of this study is to describe real-world clinical practices, barriers, and optimization strategies for implementing LCDs, VLCDs, and MR approaches, both independently and alongside incretin-based therapies, in obesity and diabesity management. A workshop-based descriptive survey with expert commentary was conducted using quantitative polling data and qualitative insights from expert discussions during three masterclasses held in India between August 2025 and January 2026. A total of 92 healthcare professionals (HCPs), including endocrinologists, diabetologists, and clinical dietitians, participated. Structured polls assessed clinical use of LCDs, VLCDs, and MRs, while open discussions provided insights into implementation strategies, barriers, and integration with incretin-based therapy. Most HCPs reported routinely recommending LCDs to 21-60% of people with obesity, while VLCDs were used more selectively. MRs were commonly recommended to 21-80% of people with obesity, as part of structured dietary strategies. The experts also rated LCD/VLCD approaches as moderately to highly effective for sustained weight loss and largely agreed that MRs remain relevant in the obesity management era, even in the presence of incretin-based therapies. These findings highlight personalized and pragmatic adoption of structured calorie-restricted dietary strategies in routine clinical practice. The HCPs supported the use of LCDs as the foundation of dietary management, while VLCDs are reserved for selected clinical indications. Additionally, they encouraged meal replacements, particularly in partial-replacement formats, as practical tools for improving adherence, supporting calorie restriction, and ensuring nutritional adequacy. Even in the era of incretin-based pharmacotherapy, HCPs support integrating structured nutrition therapy with pharmacological interventions in order to achieve sustainable weight loss and metabolic improvement.",
+          "authors": [
+            "Suresh Damodaran",
+            "Ambika Nair",
+            "Lakshmi Nagendra",
+            "et al."
+          ],
+          "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184926/"
+        },
+        {
+          "pmid": "43184924",
+          "title": "Treatment Sequences and Intervals between Intensification Steps Following Oral Monotherapy in Type 2 Diabetes: A 13-Year Nationwide Cohort Study.",
+          "abstract": "Type 2 diabetes mellitus (T2DM) is a progressive disorder requiring timely treatment intensification. Guidelines recommend that treatment be intensified promptly when glycemic targets are not met, yet delays in treatment intensification are commonly observed in real-world practice. Nevertheless, the long-term course of treatment intensification following initial oral antidiabetic drug (OAD) monotherapy remains insufficiently characterized. Using the National Health Insurance claims database, we identified patients newly diagnosed with T2DM in 2009 who initiated OAD monotherapy, and tracked their regimen-level treatment sequences through 2021. Treatment regimens were defined by the number of concurrent OAD classes or the use of injectable therapy, and intensification as an increase in class number or a switch to injectable therapy. A total of 81,918 patients were followed for a mean of 11.4\u00b12.7\u00a0years. Overall, 74.3% experienced at least one treatment intensification, predominantly in a stepwise manner. The remaining 25.7% of patients had no recorded intensification, with OAD monotherapy as their last observed treatment regimen. The last observed treatment regimen was dual therapy in 33.3%, triple therapy in 34.2%, quadruple+ therapy in 1.8%, and injectable therapy in 5.0%. Among patients who intensified, the median time from OAD monotherapy initiation to first intensification was 1.7\u00a0years, whereas the median time from dual therapy to subsequent intensification was longer (4.2\u00a0years). Among patients whose last observed treatment regimen was injectable therapy (n=4,080; insulin 83.6%, glucagon-like peptide-1 receptor agonist [GLP-1RA] 16.4%), the median time from OAD monotherapy initiation to injectable therapy was 8.0\u00a0years. Over up to 13\u00a0years of follow-up, a considerable proportion of patients remained on monotherapy, intervals between intensification steps were prolonged, and injectable therapy was infrequently utilized. Reflecting a period when sodium-glucose cotransporter 2 inhibitors and GLP-1RAs were gradually adopted, these findings provide a historical reference for evaluating subsequent changes in real-world treatment sequences.",
+          "authors": [
+            "Nam Hoon Kim",
+            "Jun Sung Moon",
+            "Kyoung Hwa Ha",
+            "et al."
+          ],
+          "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43184924/"
+        },
+        {
+          "pmid": "43171134",
+          "title": "Awareness, Use, and Willingness to Consider Glucagon-Like Peptide-1 Receptor Agonists for Donation Among Potential Living Donors with Obesity.",
+          "abstract": "Obesity disqualifies many prospective living donors. Glucagon-like peptide-1 receptor agonists(GLP-1s) are increasingly considered as a means to facilitate eligibility, but donor attitudes toward these medications and willingness to consider GLP-1s in support of donation under various hypothetical cost-coverage scenarios are unknown. We conducted a cross-sectional survey of potential living donors with obesity enrolled in Project Donor, a national structured lifestyle intervention program. The survey assessed demographics, weight loss history, GLP-1 awareness and use, and willingness to consider GLP-1s in support of donation under scenarios varying by relationship to intended recipient and cost coverage. Ordinal logistic regression identified predictors of willingness among potential donors. Among 282 respondents, median age and body mass index (BMI) were 42 years and 36.1 kg/m2. Most were female (70%) and White (53%). Nearly all (97%) were aware of GLP-1s; 34% reported prior use. Among prior users, 53% had discontinued, primarily due to cost (75%). Only 31% identified ongoing treatment as the option most consistent with reducing weight regain risk. When the transplant center covered medication costs for life, 83% were \"very willing\" to consider GLP-1 use in support of donation versus only 7% when self-paying (43% \"not at all willing\"). Prior GLP-1 use was the most consistent predictor of willingness across all scenarios. Potential donors with obesity demonstrate strong willingness to consider GLP-1s to support donation, though knowledge of long-term use and weight regain risk is limited. Willingness to use GLP-1s varied markedly by hypothetical cost-coverage scenario. These findings raise ethical and clinical questions and highlight the need for policies addressing financial responsibility, informed consent about cessation risks, and equitable access to pharmacotherapy for potential donors.",
+          "authors": [
+            "Macey L Levan",
+            "Katya Kaplow",
+            "Kelly Terlizzi",
+            "et al."
+          ],
+          "journal": "Clinical journal of the American Society of Nephrology : CJASN",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171134/"
+        },
+        {
+          "pmid": "43168652",
+          "title": "Transitioning From Tirzepatide to Semaglutide: A Real-World Evaluation in Ambulatory Care Patients.",
+          "abstract": "Tirzepatide, a dual glucose-dependent insulinotropic polypeptide/glucagon-like peptide-1 (GLP-1) receptor agonist, and semaglutide, a GLP-1 receptor agonist, are widely used for obesity and type 2 diabetes. Patients are frequently switched from tirzepatide to semaglutide for nonclinical reasons, yet weight outcomes after this transition are undescribed. To evaluate percent body weight change after transition to semaglutide and to describe dose-response, optimization, and discontinuation patterns. This was a retrospective chart review at a large multispecialty health system in Eastern Massachusetts. Adults aged 18 years or older were included if they received at least 2 fills of tirzepatide and subsequently at least 1 fill of semaglutide. The primary outcome was the percent change in body weight from the first semaglutide fill to the last semaglutide follow-up. Secondary outcomes included a dose-response analysis of the final tirzepatide dose and rates of semaglutide optimization and discontinuation. This study received 2 institutional review board approvals. Among 85 patients, the mean percent weight change was -5.0% (95% CI, -6.5 to -3.5); paired absolute weight change was -10.7 pounds (95% CI, -13.9 to -7.5;  Most patients continued to lose weight after transitioning to semaglutide. The inverse dose response suggested attenuated loss after higher tirzepatide doses, warranting earlier optimization. These hypothesis-generating data can inform counseling during treatment-altering decisions.",
+          "authors": [
+            "Peter Hiller",
+            "Jacqueline Burke",
+            "Devan Hawkins",
+            "et al."
+          ],
+          "journal": "The Journal of pharmacy technology : jPT : official publication of the Association of Pharmacy Technicians",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168652/"
+        },
+        {
+          "pmid": "43168165",
+          "title": "Early Response to Semaglutide in Individuals With Initial Low Response to a Structured Meal Replacement Intervention: A Retrospective Cohort Study.",
+          "abstract": "The efficacy of semaglutide in those who have not responded to a first-line structured meal replacement programme is unknown. We evaluated early weight loss outcomes following semaglutide treatment in this population. This was a retrospective cohort study conducted at a specialist weight management service in Auckland, New Zealand. Individuals who did not lose \u2265\u20095% body weight after 4\u2009weeks of intensive meal replacement were treated with funded semaglutide supplied by the service for an initial 12\u2009weeks with continuing wraparound support. The primary outcome was the proportion of participants achieving \u2265\u20095% weight reduction after 12\u2009weeks of semaglutide treatment. Between January 2025 and June 2026, 46 people were prescribed semaglutide following low initial response to a structured meal replacement programme. 35/46 (76%) were of M\u0101ori or Pacific ethnicity and 28 (61%) were female. The mean baseline weight was 162.6\u2009kg, corresponding to a mean body mass index of 55.5\u2009kg/m We observed lower than anticipated early weight reductions with semaglutide in a population with preceding low response to a structured meal replacement intervention.",
+          "authors": [
+            "James A D Shand",
+            "Yannan Jiang",
+            "Rinki Murphy"
+          ],
+          "journal": "Diabetes, obesity & metabolism",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168165/"
+        },
+        {
+          "pmid": "43168141",
+          "title": "Annual Total eGFR Slope and Cardiovascular and Kidney Outcomes of Semaglutide in Adults With and Without Type 2 Diabetes: A Systematic Review and Meta-Analysis of Randomised Controlled Trials.",
+          "abstract": "To assess semaglutide's effects on cardiovascular and kidney outcomes and the annual total slope of estimated glomerular filtration rate (eGFR) in adults with Type 2 diabetes at high cardiovascular risk or chronic kidney disease, and in non-diabetic adults with overweight/obesity. PubMed/MEDLINE, Embase and CENTRAL were searched to September 2026. Co-primary outcomes were major adverse cardiovascular events (MACE-3) and the kidney composite endpoint, pooled by random-effects models; risk of bias (RoB 2) and certainty (GRADE) were assessed. In five pooled trials (37\u2009267 participants; 37\u2009250 with slope data), annual total eGFR decline was slower (mean difference 0.60\u2009mL/min/1.73\u2009m The principal finding is a slower annual total eGFR decline (very low certainty); MACE-3 was reduced (high certainty), the kidney composite was supportive, and heart-failure and mortality findings were exploratory. PROSPERO: CRD420261496524.",
+          "authors": [
+            "Peichen Zhang",
+            "Tianzhi Zang"
+          ],
+          "journal": "Diabetes, obesity & metabolism",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168141/"
+        },
+        {
+          "pmid": "43168131",
+          "title": "Tirzepatide Treatment Persistence, Weight Change and Cardiometabolic Risk Factor Changes Among Adults With Obesity or Overweight in the United States: Results From a 12-Month Real-World Claims Database Analysis.",
+          "abstract": "Tirzepatide, a dual glucose-dependent insulinotropic polypeptide and glucagon-like peptide 1 receptor agonist (GLP-1 RA), has shown sustained and clinically meaningful weight reduction among people with obesity or overweight in clinical trials. This study aimed to describe real-world utilization and effectiveness of tirzepatide among US adults with obesity or overweight. This retrospective observational study conducted in the United States used claims and electronic health records from the Healthcare Integrated Research Database. Adults with \u2265\u20091 claim for tirzepatide during 8 November 2023 to 30 June 2024, with continuous medical and pharmacy enrolment during \u2265\u200912-month pre- and post-index periods were included. Analyses included baseline demographics and clinical characteristics, tirzepatide utilization and clinical effectiveness (change from baseline in weight, body mass index [BMI], cardiometabolic risk factors). Tirzepatide utilization was assessed among obesity medication (OM)-eligible individuals (BMI: \u2265\u200930\u2009kg/m Of the 21\u2009167 OM-eligible individuals who initiated tirzepatide (mean age: 46.4\u2009years; female: 73%), with a 45- and 60-day gap, 51.3% and 57.0% remained persistent and 71.4% and 71.0% either were persistent or reinitiated tirzepatide over 12\u2009months, respectively. Among individuals in the persistent cohort who were persistent on tirzepatide treatment during the 12-month follow-up and with pre- and post-index measurements (GLP-1 RA-naive, n\u2009=\u2009437 and GLP-1 RA-experienced, n\u2009=\u2009179), clinically meaningful weight reduction and numerical reductions in cardiometabolic risk factors were generally observed, with a mean percent [95% CI] weight reduction of 18.8% [-19.6, -18.0] in GLP-1 RA-naive and 12.9% [-14.1, -11.7] in GLP-1 RA-experienced subgroups. This study's findings suggest that over half of the US adults with obesity or overweight in this commercially insured population who initiated tirzepatide remained on treatment over a 12-month follow-up. Persistent tirzepatide users with both pre- and post-index measurements achieved clinically meaningful weight reduction and changes in cardiometabolic risk factors during 12-month follow-up.",
+          "authors": [
+            "Theresa Hunter Gibble",
+            "Kayla Crocker",
+            "Donna Mojdami",
+            "et al."
+          ],
+          "journal": "Diabetes, obesity & metabolism",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168131/"
+        },
+        {
+          "pmid": "43155366",
+          "title": "Real-World Effectiveness and Safety of Biosynthetic Semaglutide versus Non-semaglutide Therapy during Ramadan in Type 2 Diabetes: A Prospective Cohort Study.",
+          "abstract": "Guidance on injectable glucagon-like peptide 1 receptor agonists such as biosynthetic semaglutide during Ramadan fasting is largely extrapolated from oral agents and small case series. We compared biosynthetic semaglutide with non-semaglutide background therapy in adults with type 2 diabetes mellitus (T2DM) who elected to fast during Ramadan. This prospective, non-interventional, multicentre cohort study, with a 24-week follow-up period, was conducted in Pakistan between November 2025 and June 2026 and included 278 adults with T2DM receiving biosynthetic semaglutide (group A, n\u2009=\u2009139) or a non-semaglutide regimen (group B, n\u2009=\u2009139). Patients were assessed at a pre-Ramadan baseline visit and a post-Ramadan follow-up visit. Co-primary endpoints were change in glycated haemoglobin (HbA1c), change in body weight and hypoglycaemia. Between-group differences were estimated using analysis of covariance adjusted for baseline value, age, diabetes duration, gender and body mass index, with propensity-score matching as a sensitivity analysis. Semaglutide use was associated with significantly greater adjusted reductions in HbA1c (-0.28%; 95% confidence interval [CI],\u2009-0.49 to\u2009-0.07%; p\u2009=\u20090.0093) and body weight (-1.62\u00a0kg; 95% CI,\u2009-2.26 to\u2009-0.98%; p\u2009<\u20090.0001). Hypoglycaemia occurred in 2.9% of group A and 10.1% of group B (unadjusted odds ratio, 0.27; 95% CI, 0.07-0.95%; p\u2009=\u20090.040), but the association was attenuated after adjustment (odds ratio, 0.39; 95% CI, 0.11-1.23%; p\u2009=\u20090.061). Fasting plasma glucose and diastolic blood pressure improved more with semaglutide and medication adherence was better preserved. Baseline characteristics differed between groups, notably in diabetes duration, weight, body mass index and HbA1c. Continuing biosynthetic semaglutide through Ramadan was associated with greater reductions in HbA1c and body weight than non-semaglutide therapy, with numerically fewer hypoglycaemic events that were not significant after adjustment. These findings support its feasibility under structured counselling, but residual confounding cannot be excluded and confirmation in randomised or propensity-matched studies is needed. This trial was registered with the Australian New Zealand Clinical Trials Registry (ANZCTR; ACTRN12625000610437). Graphical abstract available for this article.",
+          "authors": [
+            "Arshad Hussain",
+            "Muhammad Umar Wahab",
+            "Saleem Qureshi",
+            "et al."
+          ],
+          "journal": "Diabetes therapy : research, treatment and education of diabetes and related disorders",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43155366/"
+        },
+        {
+          "pmid": "43149865",
+          "title": "Efficacy and safety of retatrutide in adults with overweight, obesity, or type 2 diabetes: a systematic review and meta-analysis of randomized controlled trials.",
+          "abstract": "Retatrutide is a triple glucose-dependent insulinotropic polypeptide (GIP), glucagon-like peptide\u2009-\u20091 (GLP-1), and glucagon receptor agonist under investigation for obesity and type 2 diabetes mellitus (T2DM). This meta-analysis evaluated its efficacy and safety across randomized controlled trials (RCTs).\u00a0PubMed, Embase, Scopus, and ClinicalTrials.gov were searched from inception through October 2, 2026. RCTs comparing retatrutide with placebo or active comparators were eligible. Random-effects meta-analyses assessed efficacy and safety outcomes, with subgroup analyses by maintenance dose and clinical population. Risk of bias and certainty of evidence were evaluated using RoB 2 and GRADE, respectively.\u00a0Six RCTs involving 4,369 participants were included. In primary dose specific analyses (4, 9, and 12\u00a0mg), retatrutide reduced body weight by 10.76\u00a0pp (95% confidence interval [CI] 6.36 to 15.15), 16.69\u00a0pp (9.22 to 24.16), and 18.35\u00a0pp (12.63 to 24.08) (exploratory overall mean difference [MD] 15.05\u00a0pp reduction), alongside consistent dose specific reductions in glycated hemoglobin (1.08 to 1.35\u00a0pp; exploratory overall MD 1.25\u00a0pp reduction), fasting serum glucose (28.70 to 36.45\u00a0mg/dL; exploratory overall MD 33.15\u00a0mg/dL reduction), triglycerides (22.88 to 36.73\u00a0pp; exploratory overall MD 30.91\u00a0pp reduction), non high density lipoprotein cholesterol (10.18 to 15.19\u00a0pp; exploratory overall MD 13.24\u00a0pp reduction), systolic blood pressure (3.28 to 7.16\u00a0mmHg; exploratory overall MD 5.17\u00a0mmHg reduction), and waist circumference (5.98 to 10.35\u00a0cm; exploratory overall MD 8.67\u00a0cm reduction). Heterogeneity was substantial for several outcomes. Treatment emergent adverse events and gastrointestinal adverse events leading to discontinuation were significantly increased, particularly at 12\u00a0mg. Serious adverse events and adverse events leading to discontinuation showed borderline upward signals, while all cause mortality showed no statistically significant difference within wide confidence intervals (risk ratio 0.80, 95% CI 0.29 to 2.18).\u00a0Across evaluated doses, retatrutide reduced body weight and improved intermediate glycaemic, lipid, blood pressure, and anthropometric markers, alongside dose dependent gastrointestinal discontinuations. These surrogate improvements do not establish reductions in clinical cardiovascular events or mortality, and sparse safety events require longer term outcome trials.",
+          "authors": [
+            "Mohammad Abbas",
+            "Salah A Abdelrahim",
+            "Muhammad Yahya",
+            "et al."
+          ],
+          "journal": "Naunyn-Schmiedeberg's archives of pharmacology",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43149865/"
+        },
+        {
+          "pmid": "42854804",
+          "title": "Association Between Socioeconomic Deprivation and Clinical Outcomes of Glucagon-Like Peptide-1 Receptor Agonists in Heart Failure.",
+          "abstract": "The impact of socioeconomic deprivation on the effectiveness and safety of glucagon-like peptide-1 receptor agonists (GLP-1RAs) in heart failure (HF) remains unclear. We evaluated GLP-1RA-associated outcomes across socioeconomic strata and quantified residual disparities among GLP-1RA users. Using the TriNetX Global Network (2020 to 2024), adults with HF initiating GLP-1RA therapy were categorized as socioeconomically deprived or nondeprived. Cohorts were 1:1 propensity-score matched within each stratum, enabling three comparisons: GLP-1RA users vs nonusers in deprived patients, GLP-1RA users vs nonusers in nondeprived patients, and deprived vs nondeprived among GLP-1RA users. Cox models estimated adjusted hazard ratios (aHRs) for 12-month mortality and hospitalization outcomes. Among deprived patients, GLP-1RA users (n = 22,585) were compared with nonusers (n = 194,967); among nondeprived patients, users (n = 116,439) were compared with nonusers (n = 2,254,050). In a direct comparison restricted to GLP-1RA users, deprived (n = 21,171) and nondeprived (n = 104,887) patients were analyzed. GLP-1RA therapy was associated with similar relative reductions in all-cause mortality or hospitalization in deprived (aHR 0.68, 95% confidence interval [CI] 0.66 to 0.70) and nondeprived patients (aHR 0.68, 95% CI 0.67 to 0.69). However, deprived users had worse outcomes than non-deprived users (35.5% vs 27.1%; aHR 1.50, 95% CI 1.44 to 1.55), driven by higher hospitalization (aHR 1.53, 95% CI 1.48 to 1.58) and mortality (aHR 1.13, 95% CI 1.02 to 1.24). HF exacerbation (aHR 1.11) and ischemic stroke (aHR 1.16) were also increased. GLP-1RA use was associated with similar relative reductions in adverse outcomes across socioeconomic groups; however, socioeconomically deprived patients continued to experience higher absolute event rates, likely reflecting persistent baseline disparities and residual risk.",
+          "authors": [
+            "Shaheer Qureshi",
+            "Maryam Sajid",
+            "Habib R Khan",
+            "et al."
+          ],
+          "journal": "The American journal of cardiology",
+          "pub_date": "Dec 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42854804/"
+        }
+      ],
+      "summaries": [
+        {
+          "study_type": "Cross-sectional study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "Adults with obesity and type 2 diabetes in India",
+          "medications": "Low-calorie diets, very-low-calorie diets, meal replacement formulas",
+          "country_dataset": "India",
+          "key_findings": "Study describes real-world implementation of structured calorie-restricted dietary approaches in routine clinical practice, examining efficacy for weight reduction and metabolic improvement in diabesity management."
+        },
+        {
+          "study_type": "Retrospective cohort study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "Patients newly diagnosed with type 2 diabetes in 2009 initiating oral antidiabetic drug monotherapy",
+          "medications": "Oral antidiabetic drugs",
+          "country_dataset": "National Health Insurance claims database (country not specified in abstract)",
+          "key_findings": "Study characterized long-term treatment intensification patterns following initial oral monotherapy over 13 years, documenting delays in treatment intensification commonly observed in real-world practice."
+        },
+        {
+          "study_type": "Cross-sectional study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "Potential living donors with obesity enrolled in Project Donor lifestyle intervention program",
+          "medications": "GLP-1 receptor agonists",
+          "country_dataset": "United States (national program)",
+          "key_findings": "Study assessed awareness, current use, and willingness to consider GLP-1 receptor agonists among obese potential living kidney donors under various cost-coverage scenarios to facilitate donation eligibility."
+        },
+        {
+          "study_type": "Retrospective cohort study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "Ambulatory care patients with obesity or type 2 diabetes switched from tirzepatide to semaglutide",
+          "medications": "Tirzepatide, semaglutide",
+          "country_dataset": "Eastern Massachusetts, United States",
+          "key_findings": "Real-world evaluation documented percent body weight change, dose-response patterns, optimization strategies, and discontinuation rates following transition from tirzepatide to semaglutide for nonclinical reasons."
+        },
+        {
+          "study_type": "Retrospective cohort study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "Individuals with initial low response (weight loss <5%) to structured meal replacement intervention",
+          "medications": "Semaglutide, meal replacement",
+          "country_dataset": "Auckland, New Zealand",
+          "key_findings": "Study evaluated early weight loss outcomes and treatment efficacy following semaglutide initiation in patients who failed to achieve \u22655% body weight loss after 4 weeks of intensive meal replacement intervention."
+        },
+        {
+          "study_type": "Systematic review and meta-analysis",
+          "study_type_category": "meta-analysis",
+          "include": true,
+          "sample_size": "37,267 participants across 5 pooled trials",
+          "population": "Adults with type 2 diabetes at high cardiovascular risk or chronic kidney disease, and non-diabetic adults with overweight/obesity",
+          "medications": "Semaglutide versus placebo or active comparators",
+          "country_dataset": "Multiple countries (randomized controlled trials)",
+          "key_findings": "Meta-analysis of five RCTs assessed semaglutide's effects on cardiovascular outcomes (MACE-3), kidney composite endpoints, and annual eGFR slope in diverse populations with diabetes and obesity."
+        },
+        {
+          "study_type": "Real-world study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "US adults with obesity or overweight initiating tirzepatide",
+          "medications": "Tirzepatide",
+          "country_dataset": "United States (Healthcare Integrated Research Database claims and EHR)",
+          "key_findings": "12-month real-world analysis demonstrated tirzepatide treatment persistence, weight change, and cardiometabolic risk factor improvements in adults with obesity or overweight in routine US clinical practice."
+        },
+        {
+          "study_type": "Prospective cohort study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "n=278 (semaglutide n=139, non-semaglutide n=139)",
+          "population": "Adults with type 2 diabetes fasting during Ramadan",
+          "medications": "Biosynthetic semaglutide versus non-semaglutide therapy",
+          "country_dataset": "Pakistan",
+          "key_findings": "Prospective 24-week study compared effectiveness and safety of biosynthetic semaglutide with non-semaglutide therapy in type 2 diabetes patients who elected to fast during Ramadan."
+        },
+        {
+          "study_type": "Systematic review and meta-analysis",
+          "study_type_category": "meta-analysis",
+          "include": true,
+          "sample_size": "Multiple randomized controlled trials (exact number not specified in abstract)",
+          "population": "Adults with overweight, obesity, or type 2 diabetes",
+          "medications": "Retatrutide versus placebo or active comparators",
+          "country_dataset": "Multiple countries (randomized controlled trials)",
+          "key_findings": "Meta-analysis of RCTs evaluated efficacy and safety of retatrutide, a triple GIP/GLP-1/glucagon receptor agonist, with subgroup analyses by maintenance dose and baseline characteristics."
+        },
+        {
+          "study_type": "Real-world study",
+          "study_type_category": "observational",
+          "include": true,
+          "sample_size": "Not reported",
+          "population": "Adults with heart failure, stratified by socioeconomic deprivation status",
+          "medications": "GLP-1 receptor agonists",
+          "country_dataset": "TriNetX Global Network (2020-2024)",
+          "key_findings": "Real-world analysis using propensity-score matching examined GLP-1RA-associated clinical outcomes in heart failure across socioeconomic strata and quantified residual health disparities among GLP-1RA users."
+        }
+      ],
+      "excluded_count": 10
+    }
+  ]
+}
